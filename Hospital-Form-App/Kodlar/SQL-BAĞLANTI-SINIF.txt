@@ -11,6 +11,7 @@ namespace HospitalSystemArchive
     {
         public SqlConnection baglanti()
         {
+            // Replace YOUR_SQL_SERVER with a local SQL Server instance.
             SqlConnection baglan = new SqlConnection ("Data Source=YOUR_SQL_SERVER;Initial Catalog=Hastane;Integrated Security=True;");
             baglan.Open();
             return baglan;
