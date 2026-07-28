@@ -4,7 +4,9 @@ A 2024 academic Windows Forms project exploring patient, doctor and secretary wo
 
 ## Archive Notice
 
-> **Repository status:** Source archive. This repository preserves code excerpts, a SQL Server schema, interface screenshots and project documentation from the original 2024 academic build. The original Visual Studio solution, project, Designer and resource files are not currently included, so the application cannot be built directly from this repository.
+> **Repository status:** Source archive. This repository preserves code excerpts, a SQL Server schema and privacy-safe interface evidence from the original 2024 academic build. The original Visual Studio solution, project, Designer and resource files are not currently included, so the application cannot be built directly from this repository.
+>
+> Public code excerpts and visual evidence in the current tree have been sanitized to remove personal identifiers, local machine names and example personal data. Placeholder values are used where the original archive contained environment-specific information.
 
 [View the complete portfolio case study](https://kaanbalci.com/hospital-system-case-study.html) · [Visit the portfolio](https://kaanbalci.com/)
 
@@ -13,8 +15,6 @@ A 2024 academic Windows Forms project exploring patient, doctor and secretary wo
 Hospital System is an individual academic desktop-software project developed in 2024 for a Visual Programming course. It demonstrates multi-form navigation, database-backed credential checks, appointment-slot workflows and CRUD operations across patient, doctor and secretary interfaces.
 
 The project is preserved as technical evidence of the original implementation rather than as a currently runnable software release.
-
-This repository preserves meaningful technical evidence from a 2024 academic C# desktop project while clearly documenting the limits of the currently available source archive.
 
 ## Portfolio Case Study
 
@@ -97,11 +97,11 @@ Doctor
 ## Repository Contents
 
 - 17 archived C# code excerpts stored as `.txt`, including 15 form implementations
-- SQL Server schema export
-- Application screenshots
-- Database screenshots
-- Original project report and documentation
+- SQL Server schema-only export
+- Five privacy-safe interface and database evidence images
 - README documentation
+
+Legacy screenshots and PDFs containing personal identifiers, example records or local environment details are intentionally excluded from the current tree.
 
 The original solution, project, source, Designer, resource, application-configuration and build-output files are not currently part of this archive.
 
@@ -128,7 +128,7 @@ Documented schema boundaries:
 
 ## Interface Evidence
 
-The following privacy-safe derivatives preserve interface evidence without exposing the identifiers, names, complaint text, passwords or local server name visible in some legacy screenshots.
+The following privacy-safe derivatives preserve interface evidence without exposing the identifiers, names, complaint text, passwords or local server name visible in removed legacy screenshots.
 
 ### Patient appointment workflow
 
@@ -182,6 +182,7 @@ This repository is an academic archive and must not be used for real patient or 
 - Do not use real personal information.
 - Do not use the archived password model in production.
 - Do not treat the screenshots as production healthcare records.
+- Environment-specific connection information uses the `YOUR_SQL_SERVER` placeholder.
 - No healthcare compliance or security certification is claimed.
 - The project is not affiliated with or deployed by a hospital.
 
@@ -220,6 +221,6 @@ A future restoration would require:
 
 - **Portfolio:** [https://kaanbalci.com/](https://kaanbalci.com/)
 - **Case study:** [https://kaanbalci.com/hospital-system-case-study.html](https://kaanbalci.com/hospital-system-case-study.html)
-- **LinkedIn:** [https://linkedin.com/in/balcikaan/](https://linkedin.com/in/balcikaan/)
+- **LinkedIn:** [https://www.linkedin.com/in/balcikaan/](https://www.linkedin.com/in/balcikaan/)
 - **GitHub:** [https://github.com/UAJOP](https://github.com/UAJOP)
 - **Email:** [kaanb8776@gmail.com](mailto:kaanb8776@gmail.com)
