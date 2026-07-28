@@ -5,13 +5,14 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Data.SqlClient;
 
-namespace KAAN_BALCI_20222425006_C__PROJECT
+namespace HospitalSystemArchive
 {
      class sqlbaglantisi
     {
         public SqlConnection baglanti()
         {
-            SqlConnection baglan = new SqlConnection ("Data Source=AJOP\\MSSQLSERVER1;Initial Catalog=Hastane;Integrated Security=True;");
+            // Replace YOUR_SQL_SERVER with a local SQL Server instance.
+            SqlConnection baglan = new SqlConnection ("Data Source=YOUR_SQL_SERVER;Initial Catalog=Hastane;Integrated Security=True;");
             baglan.Open();
             return baglan;
         }

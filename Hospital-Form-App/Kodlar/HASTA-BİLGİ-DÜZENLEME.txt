@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Data.SqlClient;
 
-namespace KAAN_BALCI_20222425006_C__PROJECT
+namespace HospitalSystemArchive
 {
     public partial class FrmHastaBilgiDüzenle : Form
     {

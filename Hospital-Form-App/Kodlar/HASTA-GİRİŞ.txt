@@ -11,7 +11,7 @@ using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 using System.Data.SqlClient;
 using static System.Windows.Forms.VisualStyles.VisualStyleElement.Button;
 
-namespace KAAN_BALCI_20222425006_C__PROJECT
+namespace HospitalSystemArchive
 {
     public partial class FrmHastaGiris : Form
     {
