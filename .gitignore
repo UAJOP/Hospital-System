@@ -1,0 +1,56 @@
+# Visual Studio user state and caches
+.vs/
+*.suo
+*.user
+*.rsuser
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Aa]rtifacts/
+x64/
+x86/
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.iobj
+*.ipdb
+*.obj
+*.pch
+
+# Test and coverage output
+TestResults/
+*.coverage
+*.coveragexml
+
+# Local database files
+*.mdf
+*.ldf
+*.ndf
+*.db
+*.db-shm
+*.db-wal
+
+# IDE caches
+.idea/
+ipch/
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+_ReSharper*/
+
+# Temporary and local-only files
+*.cache
+*.log
+*.tmp
+*.temp
+*.tlog
+*.bak
+*.swp
+~$*
